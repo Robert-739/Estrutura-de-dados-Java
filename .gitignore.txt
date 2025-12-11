@@ -1,0 +1,7 @@
+# Ignora arquivos compilados e temporários de C/C++
+*.exe
+*.o
+*.tds
+*.out
+*.dev
+*~
